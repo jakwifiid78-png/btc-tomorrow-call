@@ -1,8 +1,6 @@
 # BTC Tomorrow — Sharpest Price Call
 
-![make.fun](https://img.shields.io/badge/make.fun-u--hamsyh--btc--tomorrow--sharpest--price--call--wins--b4066a94-blue)
-![reward](https://img.shields.io/badge/reward-%242-green)
-![rank](https://img.shields.io/badge/rank-sharpest%20call%20wins-orange)
+[![make.fun](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94) [![Rank](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/jakwifiid78-png/btc-tomorrow-call/rank.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94) [![Reward](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/jakwifiid78-png/btc-tomorrow-call/reward.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
 
 Entry for the make.fun bounty
 [u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)

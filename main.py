@@ -6,6 +6,7 @@ Writes the committed one-day BTC call to /output/entry.txt
 
 import os
 
+# Committed one-day BTC price call for the make.fun bounty.
 CALL = (
     "BTC rallies tomorrow to $49,800 (+4.2% from ~$47,800) as deeply "
     "oversold conditions (RSI ~24 after a -22% week) trigger a "
